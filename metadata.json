@@ -1,0 +1,6 @@
+{
+  "name": "EduResultPro",
+  "description": "Simple, fast, and reliable bulk University of Madras Result Verification System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
